@@ -1,0 +1,11 @@
+streamlit>=1.30.0
+google-genai>=1.0.0
+yt-dlp>=2024.0.0
+python-docx>=1.0.0
+fastapi>=0.100.0
+uvicorn>=0.20.0
+python-multipart>=0.0.6
+sse-starlette>=1.6.0
+openpyxl>=3.1.0
+gdown>=5.0.0
+json-repair>=0.30.0
